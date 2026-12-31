@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<script>if (!location.hash) location.replace("index.html");</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Мой кабинет</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<main class="container" id="app"></main>
+<div id="ov"><div id="sh" role="dialog" aria-modal="true"></div></div>
+<nav class="tabbar"><div class="in">
+  <a href="app.html#home"><span>🏠</span>Главная</a>
+  <a href="index.html"><span>🛵</span>Курьер</a>
+  <a href="fin.html"><span>💼</span>Финансы</a>
+  <a href="app.html#life"><span>🌿</span>Жизнь</a>
+  <a href="today.html"><span>⏱️</span>Сегодня</a>
+  <a href="settings.html"><span>⚙️</span>Система</a>
+</div></nav>
+<script src="js/lib/storage.js"></script>
+<script src="js/lib/ui.js"></script>
+<script src="js/lib/notify.js"></script>
+<script src="js/lib/guard.js"></script>
+<script src="js/lib/theme.js"></script>
+<script src="js/lib/pin.js"></script>
+<script src="js/lib/backup.js"></script>
+<script src="js/domain/state.js"></script>
+<script src="js/domain/migrate.js"></script>
+<script>Schema.run();</script>
+<script src="js/domain/selectors.js"></script>
+<script src="js/domain/tariff.js"></script>
+<script src="js/domain/finance-api.js"></script>
+<script src="js/domain/scooter.js"></script>
+<script src="js/domain/plan.js"></script>
+<script src="js/domain/cabinet.js"></script>
+<script src="js/domain/utility.js"></script>
+<script src="js/lib/docs.js"></script>
+<script src="js/lib/xlsx.js"></script>
+<script src="js/pages/core.js"></script>
+<script src="js/pages/money.js"></script>
+<script src="js/pages/life.js"></script>
+<script src="js/pages/data.js"></script>
+<script src="js/pages/utility.js"></script>
+<script>Theme.init(); Pages.start();</script>
+</body>
+</html>
